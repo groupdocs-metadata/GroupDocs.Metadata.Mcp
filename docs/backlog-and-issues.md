@@ -4,7 +4,7 @@ Running list of ideas, planned work, and known limitations for the
 GroupDocs.Metadata MCP server. Grouped by topic. Terse on purpose — each line is
 a ticket, not an essay. `[ ]` = open, `[x]` = shipped (kept for context).
 
-**Current surface (26.11.0):** `read_metadata`, `search_metadata`, `write_metadata`,
+**Current surface (26.12.0):** `read_metadata`, `search_metadata`, `write_metadata`,
 `remove_metadata` (full + selective `categories`), `get_document_info`, `get_license_status`
 (from Core).
 
@@ -27,7 +27,7 @@ reported and all 46 independently reproduced with control calls. A later validat
       `GroupDocs.CrossPlatform.NativeAssets` transitively — candidate fix; **verify with a Docker
       PPTX smoke after release**. Still need a per-tool image-CI smoke so a format family cannot go
       dark again. **P1**
-- [x] **M2** `mode:add` wrong failure reason + unknown modes silently = `set` — fixed in **26.11.0**.
+- [x] **M2** `mode:add` wrong failure reason + unknown modes silently = `set` — fixed in **26.12.0**.
 - [ ] **M3** Empty value accepted silently — **Low**. *Fix:* either reject it or name it explicitly
       (`cleared Author`). **P2**
 - [ ] **M4** Property categories are weak and undocumented — **Low**. *Impact:* agents filtering by
@@ -71,12 +71,12 @@ reported and all 46 independently reproduced with control calls. A later validat
   a full untrimmed publish is ~307 MB and will fail NuGet publish.
 - Linux native runs need `libfontconfig1` (Skia dlopens it); macOS needs
   `libgdiplus` via Homebrew. Docker image bundles both.
-- **PPTX/PPT on Docker** — historically broken (M1); re-check after 26.11.0 ships with
+- **PPTX/PPT on Docker** — historically broken (M1); re-check after 26.12.0 ships with
   `GroupDocs.CrossPlatform.NativeAssets`.
 
 ## Tools & functionality
 
-- [x] **M2** correct the `mode:add` failure message and reject unknown modes — 26.11.0.
+- [x] **M2** correct the `mode:add` failure message and reject unknown modes — 26.12.0.
 - [ ] **M3** handle empty values explicitly. **P2**
 - [ ] **M4** document and strengthen property categories. **P2**
 - [ ] `read_metadata` — add `format: summary | full` (default summary; omit

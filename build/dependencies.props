@@ -24,7 +24,7 @@
   </PropertyGroup>
 
   <PropertyGroup Label="Package Versions">
-    <GroupDocsMetadataMcp>26.11.0</GroupDocsMetadataMcp>
+    <GroupDocsMetadataMcp>26.12.0</GroupDocsMetadataMcp>
   </PropertyGroup>
 
   <PropertyGroup Label="External Dependency Versions">
@@ -37,7 +37,7 @@
     <GroupDocsMetadata>26.11.0</GroupDocsMetadata>
     <MicrosoftExtensionsHosting>10.0.15</MicrosoftExtensionsHosting>
     <ModelContextProtocol>1.1.0</ModelContextProtocol>
-    <MicrosoftSourceLinkGithub>8.0.0</MicrosoftSourceLinkGithub>
+    <MicrosoftSourceLinkGithub>10.0.403</MicrosoftSourceLinkGithub>
   </PropertyGroup>
 
   <PropertyGroup Label="NuGet Common Settings">
