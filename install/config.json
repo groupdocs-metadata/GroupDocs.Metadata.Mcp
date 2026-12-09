@@ -8,6 +8,8 @@
   "ghcrImage": "ghcr.io/groupdocs-metadata/metadata-net-mcp",
   "dockerHubImage": "groupdocs/metadata-net-mcp",
   "testsRepo": "groupdocs-metadata/GroupDocs.Metadata.Mcp.Tests",
+  "sourceUrl": "https://github.com/groupdocs-metadata/GroupDocs.Metadata.Mcp",
+  "defaultBranch": "master",
   "command": "dnx",
   "args": ["GroupDocs.Metadata.Mcp", "--yes"],
   "env": {

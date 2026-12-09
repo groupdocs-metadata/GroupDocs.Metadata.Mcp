@@ -4,7 +4,7 @@ Running list of ideas, planned work, and known limitations for the
 GroupDocs.Metadata MCP server. Grouped by topic. Terse on purpose — each line is
 a ticket, not an essay. `[ ]` = open, `[x]` = shipped (kept for context).
 
-**Current surface (26.12.0):** `read_metadata`, `search_metadata`, `write_metadata`,
+**Current surface (26.12.1):** `read_metadata`, `search_metadata`, `write_metadata`,
 `remove_metadata` (full + selective `categories`), `get_document_info`, `get_license_status`
 (from Core).
 

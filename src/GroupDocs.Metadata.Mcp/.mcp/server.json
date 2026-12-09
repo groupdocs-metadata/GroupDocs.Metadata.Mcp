@@ -1,14 +1,25 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "description": "MCP server for GroupDocs.Metadata — read, search, write, and remove document metadata.",
+  "title": "GroupDocs.Metadata MCP Server",
+  "websiteUrl": "https://products.groupdocs.com/metadata/mcp/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/groupdocs-metadata/GroupDocs.Metadata.Mcp/master/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "128x128"
+      ]
+    }
+  ],
   "name": "io.github.groupdocs-metadata/groupdocs-metadata-mcp",
-  "version": "26.12.0",
+  "version": "26.12.1",
   "packages": [
     {
       "registryType": "nuget",
       "registryBaseUrl": "https://api.nuget.org/v3/index.json",
       "identifier": "GroupDocs.Metadata.Mcp",
-      "version": "26.12.0",
+      "version": "26.12.1",
       "transport": {
         "type": "stdio"
       },

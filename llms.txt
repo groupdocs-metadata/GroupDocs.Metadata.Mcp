@@ -4,7 +4,7 @@ MCP server that exposes GroupDocs.Metadata for .NET — read, write, and remove 
 
 ## Install
 
-- With dnx (.NET 10 SDK, no install step): `dnx GroupDocs.Metadata.Mcp@26.12.0 --yes`
+- With dnx (.NET 10 SDK, no install step): `dnx GroupDocs.Metadata.Mcp@26.12.1 --yes`
 - As a global dotnet tool: `dotnet tool install -g GroupDocs.Metadata.Mcp` then run `groupdocs-metadata-mcp`
 - As a Docker container: `docker run --rm -i -v $(pwd)/documents:/data ghcr.io/groupdocs-metadata/metadata-net-mcp:latest`
 - Native prerequisite for native (dnx / global tool) runs on Linux and macOS: install libgdiplus — `sudo apt-get install -y libgdiplus libfontconfig1` on Linux, `brew install mono-libgdiplus` on macOS. Not needed on Windows (GDI+ built in) or in Docker (bundled in the image).
@@ -33,6 +33,8 @@ The MCP server is MIT; the underlying GroupDocs.Metadata engine requires a licen
 
 ## Key links
 
+- Product page: https://products.groupdocs.com/metadata/mcp/
+- Documentation: https://docs.groupdocs.com/metadata/mcp/ (Markdown: https://docs.groupdocs.com/metadata/mcp.md)
 - NuGet: https://www.nuget.org/packages/GroupDocs.Metadata.Mcp
 - Repository: https://github.com/groupdocs-metadata/GroupDocs.Metadata.Mcp
 - Docker: ghcr.io/groupdocs-metadata/metadata-net-mcp and docker.io/groupdocs/metadata-net-mcp

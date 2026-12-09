@@ -4,5 +4,8 @@ contact_links:
     url: https://github.com/groupdocs-metadata/GroupDocs.Metadata.Mcp/security/advisories/new
     about: Please report vulnerabilities privately — not as public issues. See SECURITY.md.
   - name: GroupDocs support forum
-    url: https://forum.groupdocs.com/
+    url: https://forum.groupdocs.com/c/metadata/
     about: Questions about the underlying GroupDocs.Metadata engine, licensing, or purchases.
+  - name: Documentation
+    url: https://docs.groupdocs.com/metadata/mcp/
+    about: Install guides, the tools reference, use cases and troubleshooting.
